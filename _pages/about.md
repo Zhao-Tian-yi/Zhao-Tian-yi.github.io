@@ -26,7 +26,7 @@ My work focuses on multimodal perception and understanding for real-world vision
 # 🔥 News
 
 <li>
-      [12/2026] :&nbsp; 🎉🎉 One paper was accepted to AAAI 2027 (<b>CCF A, Main Technical Track</b>).
+      [12/2026] :&nbsp; 🎉🎉 One paper was accepted to AAAI 2027 (<b>CCF A, RelMLLM-4B/8B</b>).
 </li>
 <li>
       [11/2026] :&nbsp; 🎉🎉 <a href="https://ieeexplore.ieee.org/document/11278552">RSDet</a> is recognized as an <b><span style="color: red;">ESI Highly Cited Paper</span></b> and an <b><span style="color: red;">ESI Hot Paper</span></b>.
