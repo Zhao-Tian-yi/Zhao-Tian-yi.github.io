@@ -65,7 +65,7 @@ My work focuses on multimodal perception and understanding for real-world vision
 
 **<u>Tianyi Zhao</u>**, Qihao Xu, Jiawen Xi, Duanni Meng, Bo Zhao, Maoxun Yuan, Xingxing Wei, Bo Li.
 
-_Association for the Advancement of Artificial Intelligence (**AAAI**), 2027_
+_AAAI Conference on Artificial Intelligence (**AAAI**), 2027_
 
 📃[**Paper**](https://arxiv.org/abs/2611.19493)     💾[**Code**](https://github.com/Zhao-Tian-yi/RelMLLM) ![img](https://img.shields.io/github/stars/Zhao-Tian-yi/RelMLLM?style=social) 🤗 **Models:** [**4B**](https://huggingface.co/tyy1850819840/RelMLLM-4B) / [**8B**](https://huggingface.co/tyy1850819840/RelMLLM-8B) <strong><span class='show_paper_citations' data-title='Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models'></span></strong>
 </div>
