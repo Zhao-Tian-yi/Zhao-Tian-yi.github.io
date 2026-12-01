@@ -58,7 +58,7 @@ My work focuses on multimodal perception and understanding for real-world vision
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/RelMLLM.webp' alt="RelMLLM" width="80%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='https://arxiv.org/html/2611.19493v1/figure4.png' alt="RelMLLM" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models](https://arxiv.org/abs/2611.19493)
