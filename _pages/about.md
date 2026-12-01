@@ -26,7 +26,7 @@ My work focuses on multimodal perception and understanding for real-world vision
 # 🔥 News
 
 <li>
-      [12/2026] :&nbsp; 🎉🎉 One paper was accepted to AAAI 2027 (<b>CCF A, RelMLLM-4B/8B</b>).
+      [12/2026] :&nbsp; 🎉🎉 One paper was accepted to AAAI 2027 (<b>CCF A, <a href="https://arxiv.org/abs/2611.19493">RelMLLM-4B/8B</a></b>).
 </li>
 <li>
       [11/2026] :&nbsp; 🎉🎉 <a href="https://ieeexplore.ieee.org/document/11278552">RSDet</a> is recognized as an <b><span style="color: red;">ESI Highly Cited Paper</span></b> and an <b><span style="color: red;">ESI Hot Paper</span></b>.
@@ -57,6 +57,19 @@ My work focuses on multimodal perception and understanding for real-world vision
 </li>
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models](https://arxiv.org/abs/2611.19493)
+
+**<u>Tianyi Zhao</u>**, Qihao Xu, Jiawen Xi, Duanni Meng, Bo Zhao, Maoxun Yuan, Xingxing Wei, Bo Li.
+
+_AAAI Conference on Artificial Intelligence (**AAAI**), 2027_
+
+📃[**Paper**](https://arxiv.org/abs/2611.19493)     💾[**Code**](https://github.com/Zhao-Tian-yi/RelMLLM) ![img](https://img.shields.io/github/stars/Zhao-Tian-yi/RelMLLM?style=social) <strong><span class='show_paper_citations' data-title='Beyond Paired Inputs: Learning to Leverage RGB-T Cross-Modal Relations in Multimodal Large Language Models'></span></strong>
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/RGBT-VGNet.png' alt="RGBT-GroundBench" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
