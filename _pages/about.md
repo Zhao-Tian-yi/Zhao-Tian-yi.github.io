@@ -27,10 +27,10 @@ My work focuses on multimodal perception and understanding for real-world vision
 
 - *2026.12:* 📝 I am invited as a reviewer for TPAMI.
 - *2026.12:* 🎉 One paper was accepted to AAAI 2027 (<b>CCF A, <a href="https://arxiv.org/abs/2611.19493">RelMLLM-4B/8B</a></b>).
-- *2026.11:* 🎉 <a href="https://ieeexplore.ieee.org/document/11278552">RSDet</a> is recognized as an <b><span style="color: red;">ESI Highly Cited Paper</span></b> and an <b><span style="color: red;">ESI Hot Paper</span></b>.
+- *2026.11:* 🏆 <a href="https://ieeexplore.ieee.org/document/11278552">RSDet</a> is recognized as an <b><span style="color: red;">ESI Highly Cited Paper</span></b> and an <b><span style="color: red;">ESI Hot Paper</span></b>.
 - *2026.11:* 📝 I am invited as a reviewer for TMM and PR.
 - *2026.06:* 🎉 One paper was accepted to ECCV 2026 (<b>CCF B</b>, <a href="https://arxiv.org/abs/2512.24561">RGBT-GroundBench</a>).
-- *2026.05:* 🚀 <a href="https://ieeexplore.ieee.org/document/11278552">RSDet</a> becomes <b><font color="red">Popular Article</font></b> of T-ITS (<b>CCF B, SCI Q1 Top</b>).
+- *2026.05:* 🏆 <a href="https://ieeexplore.ieee.org/document/11278552">RSDet</a> becomes <b><font color="red">Popular Article</font></b> of T-ITS (<b>CCF B, SCI Q1 Top</b>).
 - *2026.02:* 🎉 One paper was accepted to CVPR 2026 (<b>CCF A</b>, <a href="https://arxiv.org/abs/2508.06878">NS-FPN</a>).
 - *2026.01:* 🌐 My personal website went live.
 - *2025.12:* 🎉 One paper was accepted to IEEE T-ITS (<b>CCF B, SCI Q1 Top</b>, <a href="https://ieeexplore.ieee.org/document/11278552">RSDet</a>).
