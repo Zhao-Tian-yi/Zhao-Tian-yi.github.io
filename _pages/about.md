@@ -144,7 +144,7 @@ _ACM International Conference on Multimedia (**ACM MM**), 2025_
 
 **Reviewer**
 
-- **Journals:** IEEE Transactions on Multimedia (TMM); Pattern Recognition (PR).
+- **Journals:** IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI); IEEE Transactions on Multimedia (TMM); Pattern Recognition (PR).
 - **Conferences and review venues:** ICLR, AAAI, IJCAI, CVPR, ECCV, ACL Rolling Review (ARR), ICME, and ICASSP.
 
 # 🎖 Honors and Awards
